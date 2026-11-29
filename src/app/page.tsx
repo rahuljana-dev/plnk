@@ -64,7 +64,7 @@ export default function LandingPage() {
       </main>
 
       <footer className="border-t py-6 text-center text-[13px] text-faint">
-        Inbit. Short links and QR codes
+        Plnk. Short links and QR codes
       </footer>
     </div>
   );

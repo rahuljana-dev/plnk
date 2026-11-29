@@ -32,7 +32,7 @@ export function WebhookForm() {
           label="Endpoint URL"
           name="url"
           type="url"
-          placeholder="https://example.com/webhooks/inbit"
+          placeholder="https://example.com/webhooks/plnk"
           value={url}
           onChange={(event) => setUrl(event.target.value)}
           errors={state.fieldErrors?.url}

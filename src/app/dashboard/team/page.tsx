@@ -105,7 +105,7 @@ export default async function TeamPage() {
           <div>
             <h2 className="text-base font-medium">Invite people</h2>
             <p className="text-sm text-muted-foreground">
-              Inbit doesn&apos;t send the email. Copy the invitation link and share it
+              Plnk doesn&apos;t send the email. Copy the invitation link and share it
               yourself. It works for 7 days, only for the invited address.
             </p>
           </div>

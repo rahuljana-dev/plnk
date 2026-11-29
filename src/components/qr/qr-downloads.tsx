@@ -28,7 +28,7 @@ export function QrDownloads({ slug, style }: { slug: string; style: QrStyle }) {
   async function download(format: "png" | "svg") {
     try {
       const svg = qrDataUrl(slug, style);
-      save(format === "svg" ? svg : await toPng(svg), `inbit-${slug}.${format}`);
+      save(format === "svg" ? svg : await toPng(svg), `plnk-${slug}.${format}`);
     } catch {
       toast.error("Could not create the file. Please try again.");
     }

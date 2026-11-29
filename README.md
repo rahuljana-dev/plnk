@@ -1,4 +1,4 @@
-# Inbit
+# Plnk
 
 A URL shortener with QR codes and click analytics, built with Next.js, Supabase and shadcn/ui.
 
@@ -90,7 +90,7 @@ git add .
 ```
 
 ```bash
-git commit -m "Inbit"
+git commit -m "Plnk"
 ```
 
 ```bash

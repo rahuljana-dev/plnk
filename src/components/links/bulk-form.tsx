@@ -29,7 +29,7 @@ function downloadResults(results: BulkResult[]) {
   const href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
   const anchor = document.createElement("a");
   anchor.href = href;
-  anchor.download = "inbit-links.csv";
+  anchor.download = "plnk-links.csv";
   anchor.click();
   URL.revokeObjectURL(href);
 }

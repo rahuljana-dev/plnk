@@ -10,7 +10,7 @@ const sans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Inbit — Short links and QR codes", template: "%s | Inbit" },
+  title: { default: "Plnk — Short links and QR codes", template: "%s | Plnk" },
   description: "Shorten links, create QR codes and see where clicks come from.",
 };
 

@@ -40,9 +40,9 @@ export async function sendWebhook(target: Target, event: string, data: unknown) 
     .digest("hex");
   const status = await safePost(target.url, body, {
     "Content-Type": "application/json",
-    "User-Agent": "Inbit-Webhooks/1",
-    "X-Inbit-Event": event,
-    "X-Inbit-Signature": `t=${time},v1=${signature}`,
+    "User-Agent": "Plnk-Webhooks/1",
+    "X-Plnk-Event": event,
+    "X-Plnk-Signature": `t=${time},v1=${signature}`,
   });
 
   await createAdminClient()

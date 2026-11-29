@@ -107,7 +107,7 @@ export async function testWebhook(id: string) {
     .maybeSingle();
   if (!data) return { status: "Not found" };
 
-  const status = await sendWebhook(data, "ping", { message: "Test from Inbit" });
+  const status = await sendWebhook(data, "ping", { message: "Test from Plnk" });
   refresh();
   return { status };
 }

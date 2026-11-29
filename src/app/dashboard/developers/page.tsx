@@ -74,7 +74,7 @@ export default async function DevelopersPage() {
         <div>
           <h2 className="text-base font-medium">Webhooks</h2>
           <p className="text-sm text-muted-foreground">
-            Inbit sends a signed POST request when something happens. Each event is
+            Plnk sends a signed POST request when something happens. Each event is
             sent once, with a 5 second timeout and no retries.
           </p>
         </div>
@@ -109,7 +109,7 @@ export default async function DevelopersPage() {
           To verify a request, compute HMAC-SHA256 of{" "}
           <code className="font-mono">{"<t>.<raw body>"}</code> with the signing secret
           and compare it with <code className="font-mono">v1</code> in the{" "}
-          <code className="font-mono">X-Inbit-Signature</code> header.
+          <code className="font-mono">X-Plnk-Signature</code> header.
         </p>
       </section>
 
@@ -126,7 +126,7 @@ PATCH  /links/{id}
 DELETE /links/{id}
 GET    /links/{id}/analytics?days=30`}</pre>
         <pre className={block}>{`curl ${APP_URL}/api/v1/links \\
-  -H "Authorization: Bearer $INBIT_API_KEY" \\
+  -H "Authorization: Bearer $PLNK_API_KEY" \\
   -H "Content-Type: application/json" \\
   -d '{"destination_url": "https://example.com", "back_half": "my-link"}'`}</pre>
         <p className="text-sm text-muted-foreground">

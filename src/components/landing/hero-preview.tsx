@@ -22,7 +22,7 @@ const points = daily
 
 /** One short link with its QR code and results, as the product shows them. */
 export async function HeroPreview() {
-  // Scanning the example opens Inbit itself, never somebody's real short link.
+  // Scanning the example opens Plnk itself, never somebody's real short link.
   const qr = await QRCode.toString(APP_URL, {
     type: "svg",
     margin: 0,

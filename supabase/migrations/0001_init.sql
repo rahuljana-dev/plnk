@@ -1,4 +1,4 @@
--- Inbit: the whole database schema.
+-- Plnk: the whole database schema.
 -- Run once, in the Supabase SQL editor of a new project. A project that already
 -- has these tables needs nothing: running this there stops at the first table
 -- and changes nothing.

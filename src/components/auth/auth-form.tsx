@@ -27,7 +27,7 @@ export function AuthForm({
     <div className="grid gap-6">
       <div className="grid gap-2 text-center">
         <h1 className="text-[28px] font-medium">
-          {isSignUp ? "Create your account" : "Log in to Inbit"}
+          {isSignUp ? "Create your account" : "Log in to Plnk"}
         </h1>
         <p className="text-muted-foreground">
           {isSignUp ? "Already have an account? " : "Don't have an account? "}
